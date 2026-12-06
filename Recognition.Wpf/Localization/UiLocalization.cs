@@ -181,6 +181,7 @@ public sealed class UiLocalization : ObservableObject
         ["builtin.ocr.tesseract-japanese"] = ("Tesseract OCR 日本語", "Tesseract OCR Japanese"),
         ["builtin.ocr.ndlocr-lite"] = ("NDLOCR-Lite", "NDLOCR-Lite"),
         ["builtin.ocr.paddle-japanese-python"] = ("Paddle OCR 日本語(Python)", "Paddle OCR Japanese (Python)"),
+        ["builtin.ocr.indra-python"] = ("Indra OCR(Python)", "Indra OCR (Python)"),
         ["builtin.ocr.paddle"] = ("Paddle OCR", "Paddle OCR")
     };
 
@@ -223,6 +224,8 @@ public sealed class UiLocalization : ObservableObject
         ["builtin.ocr.tesseract-japanese:PageSegMode"] = ("ページ分割", "Page Segmentation"),
         ["builtin.ocr.tesseract-japanese:Whitelist"] = ("ホワイトリスト", "Whitelist"),
         ["builtin.ocr.ndlocr-lite:EnableTcy"] = ("縦中横補正を使う", "Enable TateChuYoko"),
+        ["builtin.ocr.indra-python:Threads"] = ("スレッド数", "Threads"),
+        ["builtin.ocr.indra-python:JapaneseOnly"] = ("日本語に固定", "Japanese only"),
         ["builtin.ocr.paddle:Preset"] = ("プリセット", "Preset"),
         ["builtin.ocr.paddle:DetModelPath"] = ("検出モデル", "Det Model"),
         ["builtin.ocr.paddle:ClsModelPath"] = ("分類モデル", "Cls Model"),
