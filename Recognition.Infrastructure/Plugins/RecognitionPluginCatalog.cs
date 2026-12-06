@@ -51,7 +51,8 @@ public sealed class RecognitionPluginCatalog : IRecognitionPluginCatalog
 
         var recognizers = new List<IRecognitionMethodFactory>
         {
-            new TemplateMatchingRecognitionFactory()
+            new TemplateMatchingRecognitionFactory(),
+            new YoloOnnxRecognitionFactory()
         };
         recognizers.AddRange(additionalRecognitionMethodFactories);
 
