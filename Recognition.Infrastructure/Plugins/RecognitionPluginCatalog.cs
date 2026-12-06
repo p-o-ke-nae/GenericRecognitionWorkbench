@@ -59,6 +59,7 @@ public sealed class RecognitionPluginCatalog : IRecognitionPluginCatalog
         {
             new NdloCrLiteOcrEngineFactory(),
             new PythonJapanesePaddleOcrEngineFactory(),
+            new IndraOcrEngineFactory(),
             new JapaneseTesseractOcrEngineFactory(),
             new TesseractOcrEngineFactory(),
             new PaddleOcrEngineFactory()
